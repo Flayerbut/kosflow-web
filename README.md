@@ -70,4 +70,26 @@ Tambah
 
 <img width="1237" height="756" alt="image" src="https://github.com/user-attachments/assets/29c4528b-3581-4925-8e7d-e6227c7f4636" />
 
+## Tugas 5
+
+Daftar Transaksi
+
+<img width="1268" height="557" alt="image" src="https://github.com/user-attachments/assets/133e9b19-129f-4456-8fa3-97e3cd591ba4" />
+
+Hapus Transaksi
+
+<img width="1270" height="467" alt="image" src="https://github.com/user-attachments/assets/71b340f1-e016-4ae8-8961-c86d93d35c3f" />
+
+Tambah transaksi
+
+<img width="1367" height="722" alt="image" src="https://github.com/user-attachments/assets/0b1303ed-5dc8-413f-8c54-526606740ae8" />
+
+Hasilnya
+
+<img width="1282" height="587" alt="image" src="https://github.com/user-attachments/assets/0ef870d7-01cc-49d6-9b5f-d18715b72575" />
+
+Filter
+
+<img width="1322" height="501" alt="image" src="https://github.com/user-attachments/assets/e3305205-2e42-4ca5-9bfd-011ea19adb93" />
+
 
