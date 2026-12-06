@@ -43,3 +43,31 @@ Tambah
 Daftar
 
 <img width="1245" height="652" alt="image" src="https://github.com/user-attachments/assets/fabe7c78-1bdb-4aff-82f2-d6897a617d0a" />
+
+## Tugas 4 - Tailwind CSS
+Kerangka tampilan KosFlow dengan Tailwind CSS ada di folder `tailwind/`:
+dashboard (grid), daftar transaksi (tabel), form tambah transaksi, dan navbar responsif.
+
+### Alasan memilih Tailwind
+KosFlow adalah aplikasi pencatat keuangan yang banyak memakai kartu ringkasan,
+tabel, dan badge warna (hijau untuk pemasukan, merah untuk pengeluaran). Tailwind
+memudahkan saya mengatur tampilan semacam itu langsung di HTML lewat utility class,
+tanpa tampilan bawaan yang seragam seperti komponen siap pakai. Prefix responsif
+(`sm:`, `md:`, `lg:`) juga memudahkan layout berubah antara HP dan desktop. Selain itu,
+Tailwind bisa dipakai lagi saat frontend dibangun dengan React di tugas berikutnya.
+
+## Screenshot
+
+Dashboard
+
+<img width="1337" height="691" alt="image" src="https://github.com/user-attachments/assets/9bd4fc30-37d6-4e2a-abb2-a9ee52fdf0a5" />
+
+Daftar
+
+<img width="1311" height="420" alt="image" src="https://github.com/user-attachments/assets/2544cf3e-8062-4425-af3b-fd1b880c07d8" />
+
+Tambah
+
+<img width="1237" height="756" alt="image" src="https://github.com/user-attachments/assets/29c4528b-3581-4925-8e7d-e6227c7f4636" />
+
+
