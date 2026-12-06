@@ -1,52 +1,51 @@
-<!DOCTYPE html>
-<html lang="id">
-
-<head>
+    <!DOCTYPE html>
+    <html lang="id">
+    <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Detail Transaksi - KosFlow</title>
-</head>
-
-<body>
+    <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
     <header>
-        <img src="images/logo.svg" alt="Logo KosFlow berupa kotak hijau tosca bertuliskan KF" width="60" height="60">
+        <div class="brand">
         <h1>KosFlow</h1>
+        </div>
         <nav aria-label="Navigasi utama">
-            <ul>
-                <li><a href="index.html">Dashboard</a></li>
-                <li><a href="transaksi.html">Daftar Transaksi</a></li>
-                <li><a href="tambah.html">Tambah Transaksi</a></li>
-            </ul>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="transaksi.html">Daftar Transaksi</a></li>
+            <li><a href="tambah.html">Tambah Transaksi</a></li>
+        </ul>
         </nav>
     </header>
 
     <main>
-        <article>
-            <h2>Detail Transaksi #2</h2>
-            <dl>
-                <dt>Tanggal</dt>
-                <dd>02-12-2026</dd>
-                <dt>Jenis</dt>
-                <dd>Pengeluaran</dd>
-                <dt>Kategori</dt>
-                <dd>Makan</dd>
-                <dt>Nominal</dt>
-                <dd>Rp25.000</dd>
-                <dt>Metode</dt>
-                <dd>Tunai</dd>
-                <dt>Catatan</dt>
-                <dd>Makan siang di warteg dekat kos</dd>
-            </dl>
-            <p>
-                <a href="tambah.html">Edit</a> |
-                <a href="transaksi.html">Kembali ke daftar</a>
-            </p>
+        <article class="detail">
+        <h2>Detail Transaksi #2</h2>
+        <dl>
+            <dt>Tanggal</dt>
+            <dd>02-12-2026</dd>
+            <dt>Jenis</dt>
+            <dd><span class="badge keluar">Pengeluaran</span></dd>
+            <dt>Kategori</dt>
+            <dd>Makan</dd>
+            <dt>Nominal</dt>
+            <dd>Rp25.000</dd>
+            <dt>Metode</dt>
+            <dd>Tunai</dd>
+            <dt>Catatan</dt>
+            <dd>Makan siang di warteg dekat kos</dd>
+        </dl>
+        <p>
+            <a href="tambah.html">Edit</a> |
+            <a href="transaksi.html">Kembali ke daftar</a>
+        </p>
         </article>
     </main>
 
     <footer>
         <p>&copy; 2026 KosFlow</p>
     </footer>
-</body>
-
-</html>
+    </body>
+    </html>

@@ -1,97 +1,96 @@
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daftar Transaksi - KosFlow</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Transaksi - KosFlow</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-    <header>
-        <img src="images/logo.svg" alt="Logo KosFlow berupa kotak hijau tosca bertuliskan KF" width="60" height="60">
-        <h1>KosFlow</h1>
-        <nav aria-label="Navigasi utama">
-            <ul>
-                <li><a href="index.html">Dashboard</a></li>
-                <li><a href="transaksi.html">Daftar Transaksi</a></li>
-                <li><a href="tambah.html">Tambah Transaksi</a></li>
-            </ul>
-        </nav>
-    </header>
+  <header>
+    <div class="brand">
+      <h1>KosFlow</h1>
+    </div>
+    <nav aria-label="Navigasi utama">
+      <ul>
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="transaksi.html">Daftar Transaksi</a></li>
+        <li><a href="tambah.html">Tambah Transaksi</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <main>
-        <h2>Daftar Transaksi</h2>
-        <p><a href="tambah.html">+ Tambah transaksi baru</a></p>
+  <main>
+    <h2>Daftar Transaksi</h2>
+    <p><a href="tambah.html">+ Tambah transaksi baru</a></p>
 
-        <article>
-            <table border="1">
-                <caption>Semua transaksi Desember 2026</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">No</th>
-                        <th scope="col">Tanggal</th>
-                        <th scope="col">Jenis</th>
-                        <th scope="col">Kategori</th>
-                        <th scope="col">Nominal</th>
-                        <th scope="col">Metode</th>
-                        <th scope="col">Aksi</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>01-12-2026</td>
-                        <td>Pemasukan</td>
-                        <td>Kiriman orang tua</td>
-                        <td>Rp1.500.000</td>
-                        <td>Transfer</td>
-                        <td><a href="detail.html">Detail</a></td>
-                    </tr>
-                    <tr>
-                        <td>2</td>
-                        <td>02-12-2026</td>
-                        <td>Pengeluaran</td>
-                        <td>Makan</td>
-                        <td>Rp25.000</td>
-                        <td>Tunai</td>
-                        <td><a href="detail.html">Detail</a></td>
-                    </tr>
-                    <tr>
-                        <td>3</td>
-                        <td>03-12-2026</td>
-                        <td>Pengeluaran</td>
-                        <td>Listrik</td>
-                        <td>Rp50.000</td>
-                        <td>E-wallet</td>
-                        <td><a href="detail.html">Detail</a></td>
-                    </tr>
-                    <tr>
-                        <td>4</td>
-                        <td>04-12-2026</td>
-                        <td>Pengeluaran</td>
-                        <td>Laundry</td>
-                        <td>Rp35.000</td>
-                        <td>Tunai</td>
-                        <td><a href="detail.html">Detail</a></td>
-                    </tr>
-                    <tr>
-                        <td>5</td>
-                        <td>05-12-2026</td>
-                        <td>Pemasukan</td>
-                        <td>Freelance</td>
-                        <td>Rp200.000</td>
-                        <td>E-wallet</td>
-                        <td><a href="detail.html">Detail</a></td>
-                    </tr>
-                </tbody>
-            </table>
-        </article>
-    </main>
+    <article>
+      <table>
+        <caption>Semua transaksi Desember 2026</caption>
+        <thead>
+          <tr>
+            <th scope="col">No</th>
+            <th scope="col">Tanggal</th>
+            <th scope="col">Jenis</th>
+            <th scope="col">Kategori</th>
+            <th scope="col">Nominal</th>
+            <th scope="col">Metode</th>
+            <th scope="col">Aksi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>01-12-2026</td>
+            <td><span class="badge masuk">Pemasukan</span></td>
+            <td>Kiriman orang tua</td>
+            <td>Rp1.500.000</td>
+            <td>Transfer</td>
+            <td><a href="detail.html">Detail</a></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>02-12-2026</td>
+            <td><span class="badge keluar">Pengeluaran</span></td>
+            <td>Makan</td>
+            <td>Rp25.000</td>
+            <td>Tunai</td>
+            <td><a href="detail.html">Detail</a></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>03-12-2026</td>
+            <td><span class="badge keluar">Pengeluaran</span></td>
+            <td>Listrik</td>
+            <td>Rp50.000</td>
+            <td>E-wallet</td>
+            <td><a href="detail.html">Detail</a></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>04-12-2026</td>
+            <td><span class="badge keluar">Pengeluaran</span></td>
+            <td>Laundry</td>
+            <td>Rp35.000</td>
+            <td>Tunai</td>
+            <td><a href="detail.html">Detail</a></td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>05-12-2026</td>
+            <td><span class="badge masuk">Pemasukan</span></td>
+            <td>Freelance</td>
+            <td>Rp200.000</td>
+            <td>E-wallet</td>
+            <td><a href="detail.html">Detail</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </article>
+  </main>
 
-    <footer>
-        <p>&copy; 2026 KosFlow</p>
-    </footer>
+  <footer>
+    <p>&copy; 2026 KosFlow</p>
+  </footer>
 </body>
-
 </html>
