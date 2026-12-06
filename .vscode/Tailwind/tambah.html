@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Transaksi - KosFlow</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="flex min-h-screen flex-col bg-teal-50 text-gray-800">
+
+    <nav class="bg-teal-700 text-white">
+        <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between px-4 py-3">
+            <a href="index.html" class="flex items-center gap-2 text-xl font-bold">
+
+                KosFlow
+            </a>
+            <label for="menu-toggle" class="cursor-pointer text-2xl md:hidden"
+                aria-label="Buka atau tutup menu">&#9776;</label>
+            <input type="checkbox" id="menu-toggle" class="peer hidden">
+            <ul class="hidden w-full flex-col gap-1 pt-3 peer-checked:flex md:flex md:w-auto md:flex-row md:pt-0">
+                <li><a href="index.html"
+                        class="block rounded-lg px-4 py-2 font-semibold hover:bg-teal-800">Dashboard</a></li>
+                <li><a href="transaksi.html" class="block rounded-lg px-4 py-2 font-semibold hover:bg-teal-800">Daftar
+                        Transaksi</a></li>
+                <li><a href="tambah.html" class="block rounded-lg bg-teal-900 px-4 py-2 font-semibold">Tambah
+                        Transaksi</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="mx-auto w-full max-w-5xl flex-1 px-4 py-6">
+        <h1 class="mb-4 text-2xl font-bold text-teal-800">Tambah Transaksi</h1>
+
+        <form action="transaksi.html" method="get" class="rounded-xl border border-teal-200 bg-white p-6 shadow-sm">
+            <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+
+                <div>
+                    <label for="tanggal" class="mb-1 block font-semibold text-teal-900">Tanggal</label>
+                    <input type="date" id="tanggal" name="tanggal" required
+                        class="w-full rounded-lg border border-gray-300 px-3 py-2 focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-200">
+                </div>
+
+                <div>
+                    <label for="jenis" class="mb-1 block font-semibold text-teal-900">Jenis</label>
+                    <select id="jenis" name="jenis" required
+                        class="w-full rounded-lg border border-gray-300 px-3 py-2 focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-200">
+                        <option value="">-- Pilih jenis --</option>
+                        <option value="pemasukan">Pemasukan</option>
+                        <option value="pengeluaran">Pengeluaran</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="kategori" class="mb-1 block font-semibold text-teal-900">Kategori</label>
+                    <select id="kategori" name="kategori" required
+                        class="w-full rounded-lg border border-gray-300 px-3 py-2 focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-200">
+                        <option value="">-- Pilih kategori --</option>
+                        <option value="kiriman">Kiriman orang tua</option>
+                        <option value="freelance">Freelance</option>
+                        <option value="makan">Makan</option>
+                        <option value="listrik">Listrik</option>
+                        <option value="laundry">Laundry</option>
+                        <option value="transport">Transport</option>
+                        <option value="lainnya">Lainnya</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="nominal" class="mb-1 block font-semibold text-teal-900">Nominal (Rp)</label>
+                    <input type="number" id="nominal" name="nominal" min="0" placeholder="Contoh: 25000" required
+                        class="w-full rounded-lg border border-gray-300 px-3 py-2 focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-200">
+                </div>
+
+                <div>
+                    <label for="metode" class="mb-1 block font-semibold text-teal-900">Metode</label>
+                    <select id="metode" name="metode"
+                        class="w-full rounded-lg border border-gray-300 px-3 py-2 focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-200">
+                        <option value="tunai">Tunai</option>
+                        <option value="transfer">Transfer</option>
+                        <option value="ewallet">E-wallet</option>
+                    </select>
+                </div>
+
+                <div class="md:col-span-2">
+                    <label for="catatan" class="mb-1 block font-semibold text-teal-900">Catatan</label>
+                    <textarea id="catatan" name="catatan" rows="4" placeholder="Contoh: makan siang di warteg"
+                        class="w-full rounded-lg border border-gray-300 px-3 py-2 focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-200"></textarea>
+                </div>
+            </div>
+
+            <div class="mt-6 flex items-center gap-4">
+                <button type="submit"
+                    class="rounded-lg bg-teal-700 px-5 py-2 font-semibold text-white hover:bg-teal-800">Simpan</button>
+                <a href="transaksi.html" class="font-semibold text-teal-700 hover:underline">Batal</a>
+            </div>
+        </form>
+    </main>
+
+    <footer class="bg-teal-900 py-4 text-center text-sm text-white">
+        <p>&copy; 2026 KosFlow</p>
+    </footer>
+</body>
+
+</html>
