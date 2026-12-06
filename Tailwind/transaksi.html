@@ -1,113 +1,89 @@
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daftar Transaksi - KosFlow</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Transaksi - KosFlow</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-
 <body class="flex min-h-screen flex-col bg-teal-50 text-gray-800">
 
-    <nav class="bg-teal-700 text-white">
-        <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between px-4 py-3">
-            <a href="index.html" class="flex items-center gap-2 text-xl font-bold">
-                KosFlow
-            </a>
-            <label for="menu-toggle" class="cursor-pointer text-2xl md:hidden"
-                aria-label="Buka atau tutup menu">&#9776;</label>
-            <input type="checkbox" id="menu-toggle" class="peer hidden">
-            <ul class="hidden w-full flex-col gap-1 pt-3 peer-checked:flex md:flex md:w-auto md:flex-row md:pt-0">
-                <li><a href="index.html"
-                        class="block rounded-lg px-4 py-2 font-semibold hover:bg-teal-800">Dashboard</a></li>
-                <li><a href="transaksi.html" class="block rounded-lg bg-teal-900 px-4 py-2 font-semibold">Daftar
-                        Transaksi</a></li>
-                <li><a href="tambah.html" class="block rounded-lg px-4 py-2 font-semibold hover:bg-teal-800">Tambah
-                        Transaksi</a></li>
-            </ul>
-        </div>
-    </nav>
+  <nav class="bg-teal-700 text-white">
+    <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between px-4 py-3">
+      <a href="index.html" class="flex items-center gap-2 text-xl font-bold">
+        KosFlow
+      </a>
+      <label for="menu-toggle" class="cursor-pointer text-2xl md:hidden" aria-label="Buka atau tutup menu">&#9776;</label>
+      <input type="checkbox" id="menu-toggle" class="peer hidden">
+      <ul class="hidden w-full flex-col gap-1 pt-3 peer-checked:flex md:flex md:w-auto md:flex-row md:pt-0">
+        <li><a href="index.html" class="block rounded-lg px-4 py-2 font-semibold hover:bg-teal-800">Dashboard</a></li>
+        <li><a href="transaksi.html" class="block rounded-lg bg-teal-900 px-4 py-2 font-semibold">Daftar Transaksi</a></li>
+        <li><a href="tambah.html" class="block rounded-lg px-4 py-2 font-semibold hover:bg-teal-800">Tambah Transaksi</a></li>
+      </ul>
+    </div>
+  </nav>
 
-    <main class="mx-auto w-full max-w-5xl flex-1 px-4 py-6">
-        <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
-            <h1 class="text-2xl font-bold text-teal-800">Daftar Transaksi</h1>
-            <a href="tambah.html" class="rounded-lg bg-teal-700 px-4 py-2 font-semibold text-white hover:bg-teal-800">+
-                Tambah Transaksi</a>
-        </div>
+  <div id="notifikasi" role="status" class="fixed right-4 top-4 z-50 hidden rounded-lg bg-teal-800 px-4 py-3 font-semibold text-white shadow-lg"></div>
 
-        <div class="overflow-x-auto rounded-xl border border-teal-200 bg-white shadow-sm">
-            <table class="w-full text-left text-sm">
-                <caption class="sr-only">Semua transaksi Desember 2026</caption>
-                <thead class="bg-teal-100 text-teal-900">
-                    <tr>
-                        <th scope="col" class="px-4 py-3">No</th>
-                        <th scope="col" class="px-4 py-3">Tanggal</th>
-                        <th scope="col" class="px-4 py-3">Jenis</th>
-                        <th scope="col" class="px-4 py-3">Kategori</th>
-                        <th scope="col" class="px-4 py-3">Nominal</th>
-                        <th scope="col" class="px-4 py-3">Metode</th>
-                    </tr>
-                </thead>
-                <tbody class="divide-y divide-gray-200">
-                    <tr>
-                        <td class="px-4 py-3">1</td>
-                        <td class="px-4 py-3">01-12-2026</td>
-                        <td class="px-4 py-3"><span
-                                class="rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-800">Pemasukan</span>
-                        </td>
-                        <td class="px-4 py-3">Kiriman orang tua</td>
-                        <td class="px-4 py-3 font-semibold text-green-700">Rp1.500.000</td>
-                        <td class="px-4 py-3">Transfer</td>
-                    </tr>
-                    <tr>
-                        <td class="px-4 py-3">2</td>
-                        <td class="px-4 py-3">02-12-2026</td>
-                        <td class="px-4 py-3"><span
-                                class="rounded-full bg-red-100 px-3 py-1 text-xs font-semibold text-red-800">Pengeluaran</span>
-                        </td>
-                        <td class="px-4 py-3">Makan</td>
-                        <td class="px-4 py-3 font-semibold text-red-700">Rp25.000</td>
-                        <td class="px-4 py-3">Tunai</td>
-                    </tr>
-                    <tr>
-                        <td class="px-4 py-3">3</td>
-                        <td class="px-4 py-3">03-12-2026</td>
-                        <td class="px-4 py-3"><span
-                                class="rounded-full bg-red-100 px-3 py-1 text-xs font-semibold text-red-800">Pengeluaran</span>
-                        </td>
-                        <td class="px-4 py-3">Listrik</td>
-                        <td class="px-4 py-3 font-semibold text-red-700">Rp50.000</td>
-                        <td class="px-4 py-3">E-wallet</td>
-                    </tr>
-                    <tr>
-                        <td class="px-4 py-3">4</td>
-                        <td class="px-4 py-3">04-12-2026</td>
-                        <td class="px-4 py-3"><span
-                                class="rounded-full bg-red-100 px-3 py-1 text-xs font-semibold text-red-800">Pengeluaran</span>
-                        </td>
-                        <td class="px-4 py-3">Laundry</td>
-                        <td class="px-4 py-3 font-semibold text-red-700">Rp35.000</td>
-                        <td class="px-4 py-3">Tunai</td>
-                    </tr>
-                    <tr>
-                        <td class="px-4 py-3">5</td>
-                        <td class="px-4 py-3">05-12-2026</td>
-                        <td class="px-4 py-3"><span
-                                class="rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-800">Pemasukan</span>
-                        </td>
-                        <td class="px-4 py-3">Freelance</td>
-                        <td class="px-4 py-3 font-semibold text-green-700">Rp200.000</td>
-                        <td class="px-4 py-3">E-wallet</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-    </main>
+  <main class="mx-auto w-full max-w-5xl flex-1 px-4 py-6">
+    <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+      <h1 class="text-2xl font-bold text-teal-800">Daftar Transaksi</h1>
+      <a href="tambah.html" class="rounded-lg bg-teal-700 px-4 py-2 font-semibold text-white hover:bg-teal-800">+ Tambah Transaksi</a>
+    </div>
 
-    <footer class="bg-teal-900 py-4 text-center text-sm text-white">
-        <p>&copy; 2026 KosFlow</p>
-    </footer>
+    <div class="mb-3 flex flex-wrap items-center gap-3">
+      <label for="filter-jenis" class="font-semibold text-teal-900">Tampilkan:</label>
+      <select id="filter-jenis" class="rounded-lg border border-gray-300 bg-white px-3 py-2">
+        <option value="semua">Semua</option>
+        <option value="pemasukan">Pemasukan</option>
+        <option value="pengeluaran">Pengeluaran</option>
+      </select>
+      <button type="button" id="btn-toggle-ringkasan" class="rounded-lg border border-teal-700 px-4 py-2 font-semibold text-teal-700 hover:bg-teal-100">Tampilkan / Sembunyikan Ringkasan</button>
+    </div>
+
+    <div id="panel-ringkasan" class="mb-4 hidden">
+      <div class="grid grid-cols-1 gap-3 rounded-xl border border-teal-200 bg-white p-4 text-center shadow-sm sm:grid-cols-3">
+        <div>
+          <p class="text-sm text-gray-500">Pemasukan</p>
+          <p id="sum-pemasukan" class="text-lg font-bold text-green-700">Rp0</p>
+        </div>
+        <div>
+          <p class="text-sm text-gray-500">Pengeluaran</p>
+          <p id="sum-pengeluaran" class="text-lg font-bold text-red-700">Rp0</p>
+        </div>
+        <div>
+          <p class="text-sm text-gray-500">Saldo</p>
+          <p id="sum-saldo" class="text-lg font-bold text-teal-700">Rp0</p>
+        </div>
+      </div>
+    </div>
+
+    <p id="info-jumlah" class="mb-2 text-sm text-gray-600"></p>
+
+    <div class="overflow-x-auto rounded-xl border border-teal-200 bg-white shadow-sm">
+      <table class="w-full text-left text-sm">
+        <caption class="sr-only">Daftar transaksi KosFlow</caption>
+        <thead class="bg-teal-100 text-teal-900">
+          <tr>
+            <th scope="col" class="px-4 py-3">No</th>
+            <th scope="col" class="px-4 py-3">Tanggal</th>
+            <th scope="col" class="px-4 py-3">Jenis</th>
+            <th scope="col" class="px-4 py-3">Kategori</th>
+            <th scope="col" class="px-4 py-3">Nominal</th>
+            <th scope="col" class="px-4 py-3">Metode</th>
+            <th scope="col" class="px-4 py-3">Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="tabel-body" class="divide-y divide-gray-200"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="bg-teal-900 py-4 text-center text-sm text-white">
+    <p>&copy; 2026 KosFlow</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
 </body>
-
 </html>
